@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid And Gap</title>
+    <style>
+        .grid-container{
+           
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            grid-template-rows: repeat(2,80px);
+            gap: 15px;
+            
+        }
+        .grid-item:nth-child(odd){
+            background-color: lightblue;
+        }
+        .grid-item:nth-child(even){
+            background-color: lightgreen;
+        }
+        .grid-item{
+            text-align: center;
+            border: 1px solid black;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+        <div class="grid-container">
+        <div class="grid-item odd">1</div>
+        <div class="grid-item even">2</div>
+        <div class="grid-item odd">3</div>
+        <div class="grid-item even">4</div>
+        <div class="grid-item odd">5</div>
+        <div class="grid-item even">6</div>
+        <div class="grid-item odd">7</div>
+        <div class="grid-item even">8</div>
+    </div>
+
+</body>
+</html>
